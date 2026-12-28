@@ -1,0 +1,32 @@
+# PDF files
+*.pdf
+
+# Java JAR files
+*.jar
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (sensitive credentials)
+.env
+
+# Input/output PDF folders
+KH/
+v1/
+v2/
+v3/
+v4/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
